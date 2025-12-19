@@ -1,0 +1,21 @@
+Python
+SQL
+Machine Learning
+Deep Learning
+Natural Language Processing
+Data Analysis
+Data Visualization
+Statistical Analysis
+Feature Engineering
+Recommendation Systems
+Sentiment Analysis
+Web Scraping
+CI/CD
+Docker
+Streamlit
+Scikit-learn
+TensorFlow
+PyTorch
+Git
+GitHub
+Cloud Computing

@@ -1,0 +1,8 @@
+streamlit
+spacy
+pandas
+numpy
+scikit-learn
+sentence-transformers
+PyPDF2
+requests

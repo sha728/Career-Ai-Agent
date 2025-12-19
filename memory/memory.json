@@ -1,0 +1,91 @@
+{
+  "github_username": "sanjanavelma",
+  "skills": [
+    "Python",
+    "Machine Learning",
+    "Data Analysis",
+    "SQL",
+    "Deep Learning"
+  ],
+  "skill_confidence": {
+    "Python": "Medium",
+    "Machine Learning": "High",
+    "Data Analysis": "High",
+    "SQL": "Medium",
+    "Deep Learning": "Medium"
+  },
+  "github_analysis": {
+    "github_found": true,
+    "username": "sanjanavelma",
+    "repo_count": 21,
+    "languages_used": {
+      "Jupyter Notebook": 7,
+      "HTML": 3,
+      "C#": 1,
+      "Python": 3,
+      "Java": 5
+    },
+    "inferred_skills": [
+      "Machine Learning",
+      "Data Analysis",
+      "NLP",
+      "Data Science",
+      "Frontend Development"
+    ],
+    "activity": {
+      "activity_level": "High",
+      "last_active_days_ago": 0
+    },
+    "reason": null
+  },
+  "education": [
+    "COLLEGE",
+    "ENGINEERING",
+    "COMPUTER SCIENCE",
+    "UNIVERSITY",
+    "BACHELOR",
+    "MASTER"
+  ],
+  "roadmap_plan": {
+    "inferred_role": "Data Scientist",
+    "focus_level": "Medium",
+    "strategy": "Role-aware priority-driven skill reinforcement",
+    "roadmap": [
+      {
+        "skill": "Machine Learning",
+        "priority_score": 104,
+        "estimated_weeks": 2,
+        "recommended_action": "Implement real-world projects and deepen concepts",
+        "reason": "High confidence, High GitHub activity, Data Scientist role relevance"
+      },
+      {
+        "skill": "Data Analysis",
+        "priority_score": 96,
+        "estimated_weeks": 2,
+        "recommended_action": "Implement real-world projects and deepen concepts",
+        "reason": "High confidence, High GitHub activity, Data Scientist role relevance"
+      },
+      {
+        "skill": "Python",
+        "priority_score": 60,
+        "estimated_weeks": 3,
+        "recommended_action": "Practice with guided projects and exercises",
+        "reason": "Medium confidence, High GitHub activity, Data Scientist role relevance"
+      },
+      {
+        "skill": "SQL",
+        "priority_score": 55,
+        "estimated_weeks": 4,
+        "recommended_action": "Practice with guided projects and exercises",
+        "reason": "Medium confidence, High GitHub activity, Data Scientist role relevance"
+      },
+      {
+        "skill": "Deep Learning",
+        "priority_score": 50,
+        "estimated_weeks": 4,
+        "recommended_action": "Relearn fundamentals and build basics-first projects",
+        "reason": "Medium confidence, High GitHub activity, Data Scientist role relevance"
+      }
+    ]
+  }
+}
